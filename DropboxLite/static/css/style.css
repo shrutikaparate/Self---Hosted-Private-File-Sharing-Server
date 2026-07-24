@@ -1,0 +1,23 @@
+body{
+    background:#f4f6f9;
+}
+
+.navbar{
+    margin-bottom:30px;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.table{
+    background:white;
+}
+
+.footer{
+    margin-top:50px;
+    padding:20px;
+    text-align:center;
+    background:#212529;
+    color:white;
+}

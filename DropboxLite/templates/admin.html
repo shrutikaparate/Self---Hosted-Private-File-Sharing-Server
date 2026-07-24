@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+
+<h1>Admin Dashboard</h1>
+
+<p>Welcome {{ username }}</p>
+
+<hr>
+
+<h2>Project Statistics</h2>
+
+<ul>
+    <li>Total Users : {{ total_users }}</li>
+    <li>Total Files : {{ total_files }}</li>
+</ul>
+
+<hr>
+
+<h2>Registered Users</h2>
+
+<table border="1" cellpadding="10">
+<tr>
+    <th>ID</th>
+    <th>Username</th>
+    <th>Email</th>
+    <th>Role</th>
+</tr>
+
+{% for user in users %}
+<tr>
+    <td>{{ user.id }}</td>
+    <td>{{ user.username }}</td>
+    <td>{{ user.email }}</td>
+    <td>{{ user.role }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<hr>
+
+<h2>Uploaded Files</h2>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>ID</th>
+    <th>Filename</th>
+    <th>Uploaded By</th>
+    <th>Uploaded At</th>
+</tr>
+
+{% for file in files %}
+<tr>
+
+<td>{{ file.id }}</td>
+
+<td>{{ file.filename }}</td>
+
+<td>{{ file.uploaded_by }}</td>
+
+<td>{{ file.uploaded_at }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/dashboard">Back</a>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+2026-07-21 09:59:29,899 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 09:59:29,899 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 09:59:29,901 - INFO -  * Restarting with stat
+2026-07-21 09:59:30,180 - WARNING -  * Debugger is active!
+2026-07-21 09:59:30,195 - INFO -  * Debugger PIN: 271-220-512
+2026-07-21 09:59:43,930 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 09:59:43,930 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 09:59:43,931 - INFO -  * Restarting with stat
+2026-07-21 09:59:44,153 - WARNING -  * Debugger is active!
+2026-07-21 09:59:44,157 - INFO -  * Debugger PIN: 271-220-512
+2026-07-21 10:00:23,516 - INFO - 103.187.249.169 - - [21/Jul/2026 10:00:23] "GET /dashboard?search=pdf HTTP/1.1" 200 -
+2026-07-21 10:00:23,945 - INFO - 103.187.249.169 - - [21/Jul/2026 10:00:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-21 10:00:26,620 - INFO - 103.187.249.169 - - [21/Jul/2026 10:00:26] "GET /dashboard?search=pdf HTTP/1.1" 200 -
+2026-07-21 19:38:39,717 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 19:38:39,718 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 19:38:39,720 - INFO -  * Restarting with stat
+2026-07-21 19:38:39,927 - WARNING -  * Debugger is active!
+2026-07-21 19:38:39,937 - INFO -  * Debugger PIN: 455-520-502
+2026-07-21 19:38:50,326 - INFO - 103.155.210.248 - - [21/Jul/2026 19:38:50] "GET /dashboard?search=pdf HTTP/1.1" 200 -
+2026-07-21 19:38:50,772 - INFO - 103.155.210.248 - - [21/Jul/2026 19:38:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-21 19:44:47,343 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 19:44:47,343 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 19:44:47,344 - INFO -  * Restarting with stat
+2026-07-21 19:44:47,551 - WARNING -  * Debugger is active!
+2026-07-21 19:44:47,555 - INFO -  * Debugger PIN: 455-520-502
+2026-07-21 19:45:05,967 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:05] "GET / HTTP/1.1" 200 -
+2026-07-21 19:45:06,136 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:06] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-07-21 19:45:19,696 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:19] "GET / HTTP/1.1" 200 -
+2026-07-21 19:45:19,780 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-21 19:45:22,497 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:22] "GET / HTTP/1.1" 200 -
+2026-07-21 19:45:22,584 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-21 19:45:23,667 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:23] "GET / HTTP/1.1" 200 -
+2026-07-21 19:45:23,761 - INFO - 103.155.210.248 - - [21/Jul/2026 19:45:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-07-21 19:45:59,850 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 19:45:59,850 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 19:45:59,851 - INFO -  * Restarting with stat
+2026-07-21 19:46:00,099 - WARNING -  * Debugger is active!
+2026-07-21 19:46:00,103 - INFO -  * Debugger PIN: 455-520-502
+2026-07-21 19:50:26,537 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 19:50:26,537 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 19:50:26,538 - INFO -  * Restarting with stat
+2026-07-21 19:50:26,750 - WARNING -  * Debugger is active!
+2026-07-21 19:50:26,754 - INFO -  * Debugger PIN: 455-520-502
+2026-07-21 21:09:48,611 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 21:09:48,612 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 21:09:48,613 - INFO -  * Restarting with stat
+2026-07-21 21:09:48,993 - WARNING -  * Debugger is active!
+2026-07-21 21:09:48,999 - INFO -  * Debugger PIN: 114-283-178
+2026-07-21 21:14:11,284 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 21:14:11,284 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 21:14:11,285 - INFO -  * Restarting with stat
+2026-07-21 21:14:11,671 - WARNING -  * Debugger is active!
+2026-07-21 21:14:11,675 - INFO -  * Debugger PIN: 114-283-178
+2026-07-21 21:15:04,204 - INFO - User 'SP' logged in.
+2026-07-21 21:15:20,652 - INFO - User 'SP' uploaded 'Shrutika_Parate_DevOps_Engineer_Resume.docx' to Amazon S3.
+2026-07-21 21:21:28,743 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 21:21:28,743 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 21:21:28,744 - INFO -  * Restarting with stat
+2026-07-21 21:21:29,136 - WARNING -  * Debugger is active!
+2026-07-21 21:21:29,139 - INFO -  * Debugger PIN: 114-283-178
+2026-07-21 21:21:37,699 - ERROR - Exception on /delete/4 [GET]
+Traceback (most recent call last):
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/DropboxLite/app.py", line 314, in delete
+KeyError: 'filepath'
+2026-07-21 21:21:40,074 - ERROR - Exception on /delete/4 [GET]
+Traceback (most recent call last):
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/DropboxLite/app.py", line 314, in delete
+KeyError: 'filepath'
+2026-07-21 21:24:14,373 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.31.40.131:5000
+2026-07-21 21:24:14,373 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-21 21:24:14,374 - INFO -  * Restarting with stat
+2026-07-21 21:24:14,759 - WARNING -  * Debugger is active!
+2026-07-21 21:24:14,763 - INFO -  * Debugger PIN: 114-283-178
+2026-07-21 21:24:20,072 - ERROR - Exception on /delete/4 [GET]
+Traceback (most recent call last):
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/DropboxLite/app.py", line 325, in delete
+    try:
+    
+KeyError: 'filepath'
+2026-07-21 21:24:22,299 - ERROR - Exception on /delete/4 [GET]
+Traceback (most recent call last):
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/DropboxLite/app.py", line 325, in delete
+    try:
+    
+KeyError: 'filepath'
+2026-07-21 21:24:23,742 - ERROR - Exception on /delete/4 [GET]
+Traceback (most recent call last):
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/DropboxLite/app.py", line 325, in delete
+    try:
+    
+KeyError: 'filepath'
+2026-07-21 21:24:28,983 - ERROR - Exception on /delete/3 [GET]
+Traceback (most recent call last):
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/DropboxLite/app.py", line 325, in delete
+    try:
+    
+KeyError: 'filepath'
+2026-07-21 21:24:31,426 - ERROR - Exception on /delete/3 [GET]
+Traceback (most recent call last):
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/home/ubuntu/DropboxLite/venv/lib/python3.14/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/DropboxLite/app.py", line 325, in delete
+    try:
+    
+KeyError: 'filepath'
+2026-07-21 21:25:35,531 - INFO - User 'SP' deleted 'Shrutika_Parate_DevOps_Engineer_Resume.docx' from Amazon S3.
+2026-07-22 19:25:37,364 - INFO - User 'SP' logged in.
+2026-07-22 19:26:15,539 - INFO - User 'SP' logged out.
+2026-07-24 17:46:56,332 - INFO - User 'SP' logged in.
+2026-07-24 17:47:22,918 - INFO - User 'SP' uploaded 'Yash_Devops.pdf' to Amazon S3.
+2026-07-24 17:48:04,198 - INFO - User 'SP' deleted 'Yash_Devops.pdf' from Amazon S3.
+2026-07-24 17:48:07,175 - INFO - User 'SP' logged out.

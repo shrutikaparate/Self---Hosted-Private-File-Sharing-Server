@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+</head>
+
+<body>
+
+<h1>Welcome {{ username }}</h1>
+
+<h3>Role : {{ role }}</h3>
+
+<hr>
+
+<a href="/upload">Upload New File</a>
+
+{% if role=="admin" %}
+
+<br><br>
+
+<a href="/admin">
+Admin Dashboard
+</a>
+
+{% endif %}
+
+<br><br>
+
+<h2>My Uploaded Files</h2>
+
+<form method="GET" action="/dashboard">
+
+<input
+type="text"
+name="search"
+placeholder="Search file..."
+value="{{ search }}">
+
+<button type="submit">
+Search
+</button>
+
+<a href="/dashboard">
+Clear
+</a>
+
+</form>
+
+<br>
+{% if files %}
+
+<table border="1" cellpadding="10">
+
+<tr>
+
+<th>Filename</th>
+
+<th>Uploaded At</th>
+
+<th>Download</th>
+
+<th>Delete</th>
+
+</tr>
+
+{% for file in files %}
+
+<tr>
+
+<td>{{ file.filename }}</td>
+
+<td>{{ file.uploaded_at }}</td>
+
+<td>
+
+<a href="/download/{{ file.filename }}">
+Download
+</a>
+
+</td>
+
+<td>
+
+<a href="/delete/{{ file.id }}"
+onclick="return confirm('Delete this file?')">
+
+Delete
+
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% else %}
+
+<p>No files uploaded.</p>
+
+{% endif %}
+
+<br><br>
+
+<a href="/logout">
+
+Logout
+
+</a>
+
+</body>
+
+</html>

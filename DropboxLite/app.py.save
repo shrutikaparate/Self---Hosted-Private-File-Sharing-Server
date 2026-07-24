@@ -1,0 +1,314 @@
+from flask import Flask, render_template, request, redirect, session, send_from_directory, abort
+from werkzeug.security import generate_password_hash, check_password_hash
+from werkzeug.utils import secure_filename
+from database import get_connection
+import os
+import logging
+
+app = Flask(__name__)
+
+app.secret_key = "DropLiteSecretKey123"
+
+UPLOAD_FOLDER = "uploads"
+app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
+
+logging.basicConfig(
+    filename="logs/app.log",
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s",
+    force=True
+)
+
+# ---------------- HOME ---------------- #
+
+@app.route("/")
+def home():
+    return render_template("index.html")
+
+
+# ---------------- REGISTER ---------------- #
+
+# ---------------- REGISTER ---------------- #
+
+@app.route("/register", methods=["GET", "POST"])
+def register():
+
+    if request.method == "POST":
+
+        fullname = request.form["fullname"]
+        username = request.form["username"]
+        email = request.form["email"]
+        password = request.form["password"]
+
+        hashed_password = generate_password_hash(password)
+
+        conn = get_connection()
+        cursor = conn.cursor()
+
+        cursor.execute("""
+            INSERT INTO users(fullname, username, email, password)
+            VALUES(%s, %s, %s, %s)
+        """, (fullname, username, email, hashed_password))
+
+        conn.commit()
+
+        logging.info(f"New user registered: {username}")
+
+        cursor.close()
+        conn.close()
+
+        return redirect("/login")
+
+    return render_template("register.html")
+
+# ---------------- LOGIN ---------------- #
+
+@app.route("/login", methods=["GET", "POST"])
+def login():
+
+    if request.method == "POST":
+
+        fullname = request.form["fullname"]
+        username = request.form["username"]
+        email = request.form["email"]
+        password = request.form["password"]
+
+        hashed_password = generate_password_hash(password)
+
+        conn = get_connection()
+        cursor = conn.cursor()
+
+        cursor.execute("""
+            INSERT INTO users (fullname, username, email, password)
+            VALUES (%s, %s, %s, %s)
+        """, (fullname, username, email, hashed_password))
+
+        conn.commit()
+
+        logging.info(f"New user registered: {username}")
+
+        cursor.close()
+        conn.close()
+
+        return redire
+# ---------------- DASHBOARD ---------------- #
+
+# ---------------- DASHBOARD ---------------- #
+
+@app.route("/dashboard")
+def dashboard():
+
+    if "username" not in session:
+        return redirect("/login")
+
+    conn = get_connection()
+    cursor = conn.cursor(dictionary=True)
+
+    # Get search value from URL
+    search = request.args.get("search", "")
+
+    # If user searched for a file
+    if search:
+
+        cursor.execute("""
+            SELECT *
+            FROM files
+            WHERE uploaded_by = %s
+            AND filename LIKE %s
+            ORDER BY uploaded_at DESC
+        """,
+        (
+            session["username"],
+            "%" + search + "%"
+        ))
+
+    # If search box is empty, show all files
+    else:
+
+        cursor.execute("""
+            SELECT *
+            FROM files
+            WHERE uploaded_by = %s
+            ORDER BY uploaded_at DESC
+        """,
+        (
+            session["username"],
+        ))
+
+    files = cursor.fetchall()
+
+    cursor.close()
+    conn.close()
+
+    return render_template(
+        "dashboard.html",
+        username=session["username"],
+        role=session["role"],
+        files=files,
+        search=search
+    )
+# ---------------- ADMIN ---------------- #
+
+@app.route("/admin")
+def admin():
+
+    if "username" not in session:
+        return redirect("/login")
+
+    if session["role"]!="admin":
+        return "Access Denied"
+
+    conn=get_connection()
+    cursor=conn.cursor(dictionary=True)
+
+    cursor.execute("SELECT * FROM users")
+    users=cursor.fetchall()
+
+    cursor.execute("SELECT * FROM files")
+    files=cursor.fetchall()
+
+    cursor.execute("SELECT COUNT(*) total_users FROM users")
+    total_users=cursor.fetchone()["total_users"]
+
+    cursor.execute("SELECT COUNT(*) total_files FROM files")
+    total_files=cursor.fetchone()["total_files"]
+
+    cursor.close()
+    conn.close()
+
+    return render_template(
+        "admin.html",
+        username=session["username"],
+        users=users,
+        files=files,
+        total_users=total_users,
+        total_files=total_files
+    )
+
+
+# ---------------- UPLOAD ---------------- #
+
+# ---------------- UPLOAD ---------------- #
+
+@app.route("/upload", methods=["GET", "POST"])
+def upload():
+
+    if "username" not in session:
+        return redirect("/login")
+
+    if request.method == "POST":
+
+        file = request.files["file"]
+
+        if file.filename == "":
+            return "Please Select File"
+
+        filename = secure_filename(file.filename)
+
+        filepath = os.path.join(
+            app.config["UPLOAD_FOLDER"],
+            filename
+        )
+
+        file.save(filepath)
+
+        conn = get_connection()
+        cursor = conn.cursor()
+
+        cursor.execute("""
+            INSERT INTO files
+            (filename, filepath, uploaded_by)
+            VALUES (%s, %s, %s)
+        """, (
+            filename,
+            filepath,
+            session["username"]
+        ))
+
+        conn.commit()
+
+        logging.info(
+            f"User '{session['username']}' uploaded '{filename}'."
+        )
+
+        cursor.close()
+        conn.close()
+
+        return redirect("/dashboard")
+
+    return render_template("upload.html")
+
+# ---------------- DOWNLOAD ---------------- #
+
+@app.route("/download/<filename>")
+def download(filename):
+
+    if "username" not in session:
+        return redirect("/login")
+
+    logging.info(
+        f"User '{session['username']}' downloaded '{filename}'."
+    )
+
+    return send_from_directory(
+        app.config["UPLOAD_FOLDER"],
+        filename,
+        as_attachment=True
+    )
+
+# ---------------- DELETE ---------------- #
+
+@app.route("/delete/<int:file_id>")
+def delete(file_id):
+
+    if "username" not in session:
+        return redirect("/login")
+
+    conn=get_connection()
+    cursor=conn.cursor(dictionary=True)
+
+    cursor.execute(
+        "SELECT * FROM files WHERE id=%s",
+        (file_id,)
+    )
+
+    file=cursor.fetchone()
+
+    if file is None:
+        abort(404)
+
+    if file["uploaded_by"]!=session["username"]:
+        abort(403)
+
+    if os.path.exists(file["filepath"]):
+        os.remove(file["filepath"])
+
+    cursor.execute(
+        "DELETE FROM files WHERE id=%s",
+        (file_id,)
+    )
+
+        conn.commit()
+
+        logging.info(
+            f"User '{session['username']}' deleted '{file['filename']}'."
+        )
+
+        cursor.close()
+        conn.close()
+
+        return redirect("/dashboard")
+
+# ---------------- LOGOUT ---------------- #
+
+@app.route("/logout")
+def logout():
+
+    if "username" in session:
+        logging.info(
+            f"User '{session['username']}' logged out."
+        )
+
+    session.clear()
+
+    return redirect("/")
